@@ -20,3 +20,12 @@ The app updates itself every time it starts (from this repo's `latest.json`, sig
 needs the same version, so it doesn't ask. `auto_update=0` in `marvel2xko.ini` turns it off.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed.
+
+## Logs
+
+Something broke? Press **Ctrl+F12** in 2XKO Marvel: it sends your logs and shows a report number.
+
+## Log server (server/)
+
+`server/logs.mjs` (Bun, no dependencies) receives the reports. Railway: deploy this repo with root directory
+`server`, add a volume at `/data`, set `ADMIN_TOKEN`. The app learns the server's address from `latest.json`.

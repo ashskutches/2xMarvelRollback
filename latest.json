@@ -1,8 +1,8 @@
 {
- "version": "3.0.4",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.4.exe",
- "bytes": 1196032,
- "sha256": "3d200ab6dfb8c121d87ba076698c68a2d1a4ec3e1ca62237d3d7261010dda009",
- "sig": "IUWtqfJ1H+ZZvhssR39mfvI70VJ6yvh7APsj/1mZvcYmDXSSarzpv0yQE0MFuUmyC+8u5ocvaV+5dUpItij3mg==",
- "notes": "Online: rule state reset each fight, desync dumps on"
+ "version": "3.0.5",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.5.exe",
+ "bytes": 1209344,
+ "sha256": "e767d3e745b591004d7a1eaba93ba80342dc1fb4228ecba51f954ca6587a9873",
+ "sig": "vKVrx9v5wSXXTAozSLSm00dtzejNkPNzScK3BzLwPMlxkTXEd3fDlTEZlEVe9UlJViMaoHwIgY+KP+3Y5thHXw==",
+ "notes": "Ctrl+F12 sends your logs"
 }

@@ -1,5 +1,11 @@
 # 2XKO Marvel — changelog
 
+## 3.0.5 (2026-11-30) - send logs with Ctrl+F12
+- Ctrl+F12 zips this PC's logs (app.log, plugin.log, Timestone's logs and desync dumps, marvel2xko.ini) and sends
+  them to the 2XKO Marvel log server; you get a report number. The admin's app downloads every new report on start.
+  Server: 2xMarvelRollback/server (Railway); its address comes with the update manifest.
+- The ini is read before the update check (it wasn't, so auto_update=0 couldn't work).
+
 ## 3.0.4 (2026-11-30) - from Mickey's log of the second test
 - Both PCs' "ts sync" lines compared: the game state was identical on both PCs every second up to frame 1680,
   Timestone flagged a desync at 1710 (right after Mickey's regular tag at ~1647). Mickey's engine ran for team 0
