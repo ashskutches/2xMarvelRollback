@@ -1,5 +1,10 @@
 # 2XKO Marvel — changelog
 
+## 3.0.7 (2026-11-30)
+- Online desync fixed (Ash vs Mickey, Timestone frame 624, checksums 4 apart): the 3x off-screen recovery kept its
+  "health last frame" outside the rollback ring, so after a rollback one frame's boost was lost on one PC only
+  (+2 instead of +6 health). That state is now in the ring and reset each fight.
+
 ## 3.0.6 (2026-11-30)
 - Ctrl+F12 also sends Timestone's newest desync dump (rollback_logs\desync_*.usdp, ~100 MB, last 6 hours), so
   both PCs' dumps can be compared. The log server takes reports up to 300 MB.
