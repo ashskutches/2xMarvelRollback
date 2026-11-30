@@ -1,5 +1,15 @@
 # 2XKO Marvel — changelog
 
+## 3.0.8 (2026-11-30)
+- Online: +60% starting health again (the health patch was skipped under Timestone; now applied from the sim step,
+  same on both PCs). Verified in the dual test: max health 16000.
+- Online duo: Timestone's lobby still needs 3 picks, but the 3rd pick is taken out of play (health 0 every simulated
+  frame, never a KO'd assist) - one assist, round ends when the duo is down. Verified in the dual test.
+- Online rule engine reads "game running" live (it was copied once at start).
+- Test tools: TM_NET_DELAY fake bad line between the dual-test games (ws2_32 hooked, loopback only, starts at the
+  fight), script "fuzz MS SEED" (random mashing, all 4 players), "expect_none", TM_TS_SYNC_EVERY, scripts ts32/ts33.
+  First real soak (r27) found a desync: one team's active tag happened on one game only (frame ~732) - open.
+
 ## 3.0.7 (2026-11-30)
 - Online desync fixed (Ash vs Mickey, Timestone frame 624, checksums 4 apart): the 3x off-screen recovery kept its
   "health last frame" outside the rollback ring, so after a rollback one frame's boost was lost on one PC only
