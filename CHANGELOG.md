@@ -1,5 +1,15 @@
 # 2XKO Marvel — changelog
 
+## 3.0.4 (2026-11-30) - from Mickey's log of the second test
+- Both PCs' "ts sync" lines compared: the game state was identical on both PCs every second up to frame 1680,
+  Timestone flagged a desync at 1710 (right after Mickey's regular tag at ~1647). Mickey's engine ran for team 0
+  (3.0.2's late side - fixed in 3.0.3).
+- Every rule variable now starts each fight from the same values on both PCs (stale state from a previous fight,
+  e.g. g_xf_expect after "fight over", came along before).
+- The per-second state check also covers each character's state flags (+0x14F0, +0x1508) and move field.
+- Timestone's desync dumps are switched on in 2XKO Marvel's copy of Timestone.ini (EnableSnapDumpWrites=1): on
+  the next desync both PCs write the game state, which shows exactly what split.
+
 ## 3.0.3 (2026-11-30) - second online test
 - Online: back to 3 picks at character select. 3.0.1's 2-pick patch made Timestone's character select see an
   invalid team, so it played its reserve team instead of what you picked (Timestone checks every team for 3

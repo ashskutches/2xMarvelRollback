@@ -1,8 +1,8 @@
 {
- "version": "3.0.3",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.3.exe",
- "bytes": 1195008,
- "sha256": "d85c861367d32ebb0e537d918678bf2ecce4df8485c04d6594e6b63e56ff5dfc",
- "sig": "tVE7b+pncXHwhn1DUEc4JcjAN+DzIsQNVF2EA5cb560X4hk7ur2KjRhMJyVCJ9S5kE/00l2q5cPe+9y3bHbmiQ==",
- "notes": "Online: your picks are used again (3 characters); P2 side fix"
+ "version": "3.0.4",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.4.exe",
+ "bytes": 1196032,
+ "sha256": "3d200ab6dfb8c121d87ba076698c68a2d1a4ec3e1ca62237d3d7261010dda009",
+ "sig": "IUWtqfJ1H+ZZvhssR39mfvI70VJ6yvh7APsj/1mZvcYmDXSSarzpv0yQE0MFuUmyC+8u5ocvaV+5dUpItij3mg==",
+ "notes": "Online: rule state reset each fight, desync dumps on"
 }
