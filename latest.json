@@ -1,8 +1,8 @@
 {
- "version": "3.0.2",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.2.exe",
- "bytes": 1193472,
- "sha256": "401bf1f16e77ed9c1e4a6abdc9cb7c6c9f5ef4f79cf706ea0ded103e7c05eb3a",
- "sig": "KUeNMOiLkLkbf8iIePR+gjeWjbE8SYSqQt85JOwQO9TFZeUOtJQW+YGyB4WQKfcN4+rVWUue7MVitQimPXGYOg==",
- "notes": "Online fixes: desync at active tags, P2 side rules, 2 characters online; auto-update"
+ "version": "3.0.3",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.3.exe",
+ "bytes": 1195008,
+ "sha256": "d85c861367d32ebb0e537d918678bf2ecce4df8485c04d6594e6b63e56ff5dfc",
+ "sig": "tVE7b+pncXHwhn1DUEc4JcjAN+DzIsQNVF2EA5cb560X4hk7ur2KjRhMJyVCJ9S5kE/00l2q5cPe+9y3bHbmiQ==",
+ "notes": "Online: your picks are used again (3 characters); P2 side fix"
 }

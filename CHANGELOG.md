@@ -1,5 +1,13 @@
 # 2XKO Marvel — changelog
 
+## 3.0.3 (2026-11-30) - second online test
+- Online: back to 3 picks at character select. 3.0.1's 2-pick patch made Timestone's character select see an
+  invalid team, so it played its reserve team instead of what you picked (Timestone checks every team for 3
+  characters, also in the packets between the PCs). 2-character teams online need Timestone's help - see HANDOFF.
+- The P2 side again: Timestone writes its log file late, so the side read from it came after the match. The side
+  is now read from Timestone's own variable, found through its "character select opened as P%d" log line's code.
+- The update check (3.0.2) worked: "3.0.2 is the newest".
+
 ## 3.0.2 (2026-11-30) - auto-update
 - On every start the app reads https://github.com/ashskutches/2xMarvelRollback (latest.json); a newer, correctly
   signed version (ECDSA P-256, key on Ash's PC) is downloaded, checked (size, SHA-256, signature), swapped in and
