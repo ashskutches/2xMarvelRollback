@@ -4,5 +4,6 @@
  "bytes": 1209344,
  "sha256": "e767d3e745b591004d7a1eaba93ba80342dc1fb4228ecba51f954ca6587a9873",
  "sig": "vKVrx9v5wSXXTAozSLSm00dtzejNkPNzScK3BzLwPMlxkTXEd3fDlTEZlEVe9UlJViMaoHwIgY+KP+3Y5thHXw==",
- "notes": "Ctrl+F12 sends your logs"
+ "notes": "Ctrl+F12 sends your logs",
+ "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
