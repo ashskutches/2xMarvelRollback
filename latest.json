@@ -1,9 +1,9 @@
 {
- "version": "3.0.5",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.5.exe",
+ "version": "3.0.6",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.6.exe",
  "bytes": 1209344,
- "sha256": "e767d3e745b591004d7a1eaba93ba80342dc1fb4228ecba51f954ca6587a9873",
- "sig": "vKVrx9v5wSXXTAozSLSm00dtzejNkPNzScK3BzLwPMlxkTXEd3fDlTEZlEVe9UlJViMaoHwIgY+KP+3Y5thHXw==",
- "notes": "Ctrl+F12 sends your logs",
+ "sha256": "ae9d7a8fdd880c567ed65e32875620572afb106a4036f17d594858dd77e87b39",
+ "sig": "SmfBrSTtvzeCJ3J6Cz81+iLFjX2j/bWb30ZP2zGyrbwJMuTao9DIXrGBlSQtQT6XQjVrXSGOTAHeEFwai6arrA==",
+ "notes": "Ctrl+F12 also sends the desync dump",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }

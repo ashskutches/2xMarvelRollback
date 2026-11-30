@@ -1,5 +1,5 @@
 // 2XKO Marvel log reports: players send a ZIP of their logs from the app (Ctrl+F12), the admin's app downloads them.
-//   POST /api/reports            body = ZIP (<= 16 MiB), headers X-App-Version, X-Player (optional)
+//   POST /api/reports            body = ZIP (<= 300 MiB: Timestone desync dumps are ~100 MB), headers X-App-Version, X-Player (optional)
 //   GET  /api/admin/reports      Authorization: Bearer $ADMIN_TOKEN -> {reports:[{id,receivedAt,appVersion,player,bytes}]}
 //   GET  /api/admin/reports/:id  Authorization: Bearer $ADMIN_TOKEN -> the ZIP
 //   GET  /health
@@ -9,7 +9,7 @@ import { join } from 'node:path';
 import { randomBytes, timingSafeEqual } from 'node:crypto';
 
 const DATA = process.env.DATA_DIR || '/data', DIR = join(DATA, 'reports'), TOKEN = process.env.ADMIN_TOKEN || '';
-const MAX = 16 * 1024 * 1024, KEEP_MS = 30 * 86400000, KEEP_N = 400;
+const MAX = 300 * 1024 * 1024, KEEP_MS = 30 * 86400000, KEEP_N = 400;
 mkdirSync(DIR, { recursive: true });
 const lastByIp = new Map();
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'Content-Type': 'application/json' } });

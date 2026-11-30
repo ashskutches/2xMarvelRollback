@@ -1,5 +1,9 @@
 # 2XKO Marvel — changelog
 
+## 3.0.6 (2026-11-30)
+- Ctrl+F12 also sends Timestone's newest desync dump (rollback_logs\desync_*.usdp, ~100 MB, last 6 hours), so
+  both PCs' dumps can be compared. The log server takes reports up to 300 MB.
+
 ## 3.0.5 (2026-11-30) - send logs with Ctrl+F12
 - Ctrl+F12 zips this PC's logs (app.log, plugin.log, Timestone's logs and desync dumps, marvel2xko.ini) and sends
   them to the 2XKO Marvel log server; you get a report number. The admin's app downloads every new report on start.
