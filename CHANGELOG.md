@@ -1,5 +1,13 @@
 # 2XKO Marvel — changelog
 
+## 3.0.16 (2026-11-30)
+- The 3rd pick no longer dies in front of everyone at the round start: it's put out of play only once it's off
+  screen after its intro (or 6 s into the fight if it never showed).
+- Online desync fixed (Ash vs Nuvic 11-30 22:37, frame 196 of the 2nd game): Timestone's rematch keeps the battle
+  manager, so the rules never saw a new fight and a KO'd-assist trip from the last game ran on into the new one.
+  The rule state is now reset on the battle frame counter's first frame of every fight.
+- The automatic desync report is sent even if the game is closed before the 25 s wait is over (on quit).
+
 ## 3.0.15 (2026-11-30)
 - Double tag fixed (Ash's video: tag into Ryu, then straight back into Sentinel before he left): the old point
   finishing its move after a tag (Sentinel's move 0x16) was taken for an assist call, so it could be tagged into
