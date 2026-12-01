@@ -1,5 +1,13 @@
 # 2XKO Marvel — changelog
 
+## 3.0.13 (2026-11-30)
+- Streamlined (Ash: "pause / menu mode / fight mode is very confusing"): no setup screen or paused input at start -
+  every connected controller joins by itself (1st = Player 1, 2nd = Player 2, saved buttons loaded) and a controller
+  that reconnects joins again. Everyone's controller drives the menus (no SELECT tap for the cursor). No MENU MODE /
+  FIGHT MODE labels, no SELECT-hold or F11 switching (menus and fights switch by themselves). The setup screen
+  (F10 / SELECT+START) stays for button setup and a local team 2.
+- The admin's report download ignores a UTF-8 mark at the start of admin-token.txt.
+
 ## 3.0.12 (2026-11-30)
 - Online desync fixed (found by the automated soak test, r28 frame 719): both teams did an active tag on the same
   frame, both asked for the X-Factor freeze, and the two PCs gave the freeze to different teams. Now the second team

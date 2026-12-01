@@ -1,9 +1,9 @@
 {
- "version": "3.0.12",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.12.exe",
- "bytes": 1289216,
- "sha256": "0f01b9dd7895ae4136482bb0b1b3840a6925eb31255f3b2a5ab81e1f181cfbbc",
- "sig": "+J0ss3weooZOawb8oP61JR/bFbRvvQEtsn/idC85LQqh+1yn+NcQ8bSt9OySEWp8EywSdkG4OiSXca4oxQ8uUg==",
- "notes": "Fixes a desync when both teams tag on the same frame",
+ "version": "3.0.13",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.13.exe",
+ "bytes": 1287680,
+ "sha256": "f9cfba88305562928287c4d8d846c74d3eed1e9c3dc856cb79f31b2f25889b01",
+ "sig": "ol9ddeu7HKZX4Oj+uMI8KHzqyW4gL9fjq5fN1esjksjdYWII1QrPZm6evJdhq9TBeK8qB5Atb73aKTfd7L0juQ==",
+ "notes": "Streamlined: controllers join by themselves, no menu/fight modes",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
