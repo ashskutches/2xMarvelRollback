@@ -1,9 +1,9 @@
 {
- "version": "3.0.14",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.14.exe",
- "bytes": 1289728,
- "sha256": "53bf6cdeb5b5eb5ac96978d72f557a752c740539fe0f3485a4beb1eea1ae2c4f",
- "sig": "EJi3q0zK1tK9IXjtaVRWk6eKVwXVD0tOIwMbfXWegDWPHkeNBhVGHSQVUPlEClNDLKSP0vSIzSxgSzRsgl+zwQ==",
- "notes": "Desync fix (tags after a rollback); desyncs send logs automatically",
+ "version": "3.0.15",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.15.exe",
+ "bytes": 1290240,
+ "sha256": "1787d76af18d61ca73b9509df7247045ec8c4f1ab529d68972c6590e839a3393",
+ "sig": "C85foBK2FLi8w3q53bp355jAshjQ/fGe4/6GnJWyEahk5fMLnQvXSiHCR8PFz8EY4BcBzBjW3WPVrgvLuQnl7A==",
+ "notes": "No double tag; P2 side buttons fixed",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }

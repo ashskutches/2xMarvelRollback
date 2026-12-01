@@ -1,5 +1,12 @@
 # 2XKO Marvel — changelog
 
+## 3.0.15 (2026-11-30)
+- Double tag fixed (Ash's video: tag into Ryu, then straight back into Sentinel before he left): the old point
+  finishing its move after a tag (Sentinel's move 0x16) was taken for an assist call, so it could be tagged into
+  again and it lingered. A tagged-out point is never "called" while it finishes / stands.
+- Online on the P2 side: H called assists (Nuvic). The button layout was read from the game's PLAYER 1 table; the P2
+  side's pad uses the PLAYER 2 table (0x2C further). Now the table of the side this PC plays.
+
 ## 3.0.14 (2026-11-30)
 - Online desync fixed (Ash vs Nuvic 11-30 21:52, frame 1419; both PCs' game hashes equal up to frame 1380): the
   tag / roman cancel request sat in the plug-in's private settings copy, outside the rollback ring. After a rollback
