@@ -1,9 +1,9 @@
 {
- "version": "3.0.16",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.16.exe",
- "bytes": 1290752,
- "sha256": "f3ae4406bbe7106021f9f2ead1b06f4a5d10ecc13425826bf4d1e9a29f9859c6",
- "sig": "jHtU2UNBcEVYmAzWG3vRJnM4xamWQkUTV4Ycd0F3eG3mlAAzPq0EvtQhZPgU3et0qz2iyly12XRcb7uSngHu3w==",
- "notes": "No dying 3rd character at round start; rematch desync fixed",
+ "version": "3.0.17",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.17.exe",
+ "bytes": 1292800,
+ "sha256": "0d24af8744ba7ec652e990ab7d3002e7d243500f5a389625c348fae0f87d32bc",
+ "sig": "QMhVI1AE9QtBSV7eLNOlgv+EjJOTmJyl/OPdBDEqgF5r5YAcDUdmj27wNRTKU0snGxEBSX5Jy6NkT/c/X+XcOQ==",
+ "notes": "Hold TAG = normal tag; KO'd assist stays longer; health by tier",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }

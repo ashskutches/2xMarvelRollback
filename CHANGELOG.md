@@ -1,5 +1,16 @@
 # 2XKO Marvel — changelog
 
+## 3.0.17 (2026-12-01)
+- Hold TAG = the game's normal tag, always: with an assist out, a TAP is the active tag (on release) and a HOLD
+  waits for the assist to leave, then does the regular tag. Before, any TAG press with an assist out became the
+  active tag (the "other" tag), held or not.
+- KO'd assist: when its attack is over it stands up and stays 1.5 s (90 frames) before it leaves, so projectiles play
+  out and it can be punished; cooldown after the trip 50% -> 35%.
+- DHC fix: a point that leaves by a DHC (install, super follow-ups) isn't taken for a called assist any more - only a
+  real assist move (0xAC-0xAE) counts after leaving point (no second active tag into it).
+- Health by character tier (Ash's list: Top +45%, Upper +50%, Medium +55%, Low +60%, Phoenix 240%) replaces +60% for
+  everyone (k_tier_health in app.c; the ini's health_percent goes to 100 once).
+
 ## 3.0.16 (2026-11-30)
 - The 3rd pick no longer dies in front of everyone at the round start: it's put out of play only once it's off
   screen after its intro (or 6 s into the fight if it never showed).
