@@ -1,5 +1,13 @@
 # 2XKO Marvel — changelog
 
+## 3.0.14 (2026-11-30)
+- Online desync fixed (Ash vs Nuvic 11-30 21:52, frame 1419; both PCs' game hashes equal up to frame 1380): the
+  tag / roman cancel request sat in the plug-in's private settings copy, outside the rollback ring. After a rollback
+  the PC that rolled back saw the request again and did the tag on a different frame (Nuvic's log: "a swap is
+  already pending", the new point mid-air at height 50 vs 45 on Ash's). The request and its details are in the ring now.
+- A desync sends the logs by itself: when Timestone reports one, the app waits for the desync dump (25 s) and sends
+  the report automatically (once per 3 minutes); the start-up window shows the report number.
+
 ## 3.0.13 (2026-11-30)
 - Streamlined (Ash: "pause / menu mode / fight mode is very confusing"): no setup screen or paused input at start -
   every connected controller joins by itself (1st = Player 1, 2nd = Player 2, saved buttons loaded) and a controller
