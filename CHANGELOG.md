@@ -1,5 +1,12 @@
 # 2XKO Marvel — changelog
 
+## 3.0.10 (2026-11-30)
+- One clean folder: drop Marvel2XKO.exe into the Marvel folder and run it - it makes <Marvel>\Marvel2XKO (asks for
+  permission once), moves itself in (the dropped copy is removed), lets this PC's users write there (so Marvel,
+  Timestone and updates never need admin again), puts its own copy of the game in Marvel2XKO\game and a
+  "2XKO Marvel" shortcut on the desktop. (Before, the game copy was in %LOCALAPPDATA%\Marvel2XKO\game - that old
+  copy is no longer used.)
+
 ## 3.0.9 (2026-11-30)
 - Start-up window (a new player "clicked on it and nothing happened"): opens the moment the app starts and ticks off
   each step - update check / download, finding Marvel, moving into the Marvel2XKO folder, the own game folder,

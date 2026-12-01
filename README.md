@@ -7,12 +7,14 @@ assists and Last Stand, online with rollback through [Timestone](https://github.
 
 1. Install Timestone in your Marvel folder as usual (only needed for online play).
 2. Download [`Marvel2XKO.exe`](https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/Marvel2XKO.exe),
-   put it in a folder of its own and run it. If it can't find Marvel, it asks for `umvc3.exe` once
-   (Steam > right-click the game > Manage > Browse local files).
-3. Answer **Yes** to "Play ONLINE with rollback?" for online, **No** for offline / Parsec.
+   drop it into your Marvel folder (next to `umvc3.exe`: Steam > right-click the game > Manage > Browse local files)
+   and run it. Click **Yes** if Windows asks for permission (once).
+3. A start-up window shows what it's doing. The first time it makes a **Marvel2XKO** folder in your Marvel folder,
+   moves itself in there and puts a **2XKO Marvel** shortcut on your desktop - start it from there from now on.
+4. Answer **Yes** to "Play ONLINE with rollback?" for online, **No** for offline / Parsec.
 
-2XKO Marvel plays from its own copy of the game (`%LOCALAPPDATA%\Marvel2XKO\game`); your normal Marvel and
-Timestone install are never changed.
+Everything for 2XKO Marvel lives in that `Marvel2XKO` folder (its own copy of the game is in `Marvel2XKO\game`);
+your normal Marvel and Timestone install are never changed. Settings and logs are in `%LOCALAPPDATA%\Marvel2XKO`.
 
 ## Updates
 
