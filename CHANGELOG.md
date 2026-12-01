@@ -1,5 +1,12 @@
 # 2XKO Marvel — changelog
 
+## 3.0.12 (2026-11-30)
+- Online desync fixed (found by the automated soak test, r28 frame 719): both teams did an active tag on the same
+  frame, both asked for the X-Factor freeze, and the two PCs gave the freeze to different teams. Now the second team
+  waits until the first team's freeze has been taken (next frame) - the same frame on both PCs (state in the ring).
+- Still open: Ash vs friend 11-30 21:52 (frame 1419, checksums 4 apart, team 1's tag right after its point got hit) -
+  needs the friend's report (his desync dump) to compare.
+
 ## 3.0.11 (2026-11-30)
 - The start-up window stays: once Marvel is up it minimizes to the taskbar ("2XKO Marvel is running") and keeps its
   "Send logs to Ash" button (usable again after 8 s). Its X / Hide only minimizes it; it goes when the app quits.

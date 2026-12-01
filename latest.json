@@ -1,9 +1,9 @@
 {
- "version": "3.0.11",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.11.exe",
- "bytes": 1288704,
- "sha256": "860d164c32005b8140ae5a6f7556ad00dab95c946560d05f9c56383906c7a092",
- "sig": "dsv+6OT/AJKk5XBt9JAGYAbVxGIj7Zdh6k9By3bmCIf6+sS9x6Hay3RIxJjHINktigPYxLqiH7WexgvdM77dOA==",
- "notes": "The start-up window stays in the taskbar with Send logs",
+ "version": "3.0.12",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.12.exe",
+ "bytes": 1289216,
+ "sha256": "0f01b9dd7895ae4136482bb0b1b3840a6925eb31255f3b2a5ab81e1f181cfbbc",
+ "sig": "+J0ss3weooZOawb8oP61JR/bFbRvvQEtsn/idC85LQqh+1yn+NcQ8bSt9OySEWp8EywSdkG4OiSXca4oxQ8uUg==",
+ "notes": "Fixes a desync when both teams tag on the same frame",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
