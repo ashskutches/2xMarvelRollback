@@ -1,9 +1,9 @@
 {
- "version": "3.0.10",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.10.exe",
+ "version": "3.0.11",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.11.exe",
  "bytes": 1288704,
- "sha256": "042c7f58793372b58ed39809fb55b655f4898261e84fadfb362c26bf948cb87f",
- "sig": "eT5772Zg5ENTlspDAxz/brtKVBWV8xnbp1CcbnPlEvqE9YDYiTxFs0y6pw7XLEaM6LCRV4n38kelRhJEoraP6w==",
- "notes": "Everything in one Marvel2XKO folder",
+ "sha256": "860d164c32005b8140ae5a6f7556ad00dab95c946560d05f9c56383906c7a092",
+ "sig": "dsv+6OT/AJKk5XBt9JAGYAbVxGIj7Zdh6k9By3bmCIf6+sS9x6Hay3RIxJjHINktigPYxLqiH7WexgvdM77dOA==",
+ "notes": "The start-up window stays in the taskbar with Send logs",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }

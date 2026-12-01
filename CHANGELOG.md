@@ -1,5 +1,9 @@
 # 2XKO Marvel — changelog
 
+## 3.0.11 (2026-11-30)
+- The start-up window stays: once Marvel is up it minimizes to the taskbar ("2XKO Marvel is running") and keeps its
+  "Send logs to Ash" button (usable again after 8 s). Its X / Hide only minimizes it; it goes when the app quits.
+
 ## 3.0.10 (2026-11-30)
 - One clean folder: drop Marvel2XKO.exe into the Marvel folder and run it - it makes <Marvel>\Marvel2XKO (asks for
   permission once), moves itself in (the dropped copy is removed), lets this PC's users write there (so Marvel,
