@@ -1,5 +1,11 @@
 # 2XKO Marvel — changelog
 
+## 3.0.9 (2026-11-30)
+- Start-up window (a new player "clicked on it and nothing happened"): opens the moment the app starts and ticks off
+  each step - update check / download, finding Marvel, moving into the Marvel2XKO folder, the own game folder,
+  Timestone found (online) or not, installing the plug-in, starting Marvel - and closes once Marvel's window is up.
+  Problems are shown in it with what to do, plus a "Send logs to Ash" button that works before the overlay exists.
+
 ## 3.0.8 (2026-11-30)
 - Online: +60% starting health again (the health patch was skipped under Timestone; now applied from the sim step,
   same on both PCs). Verified in the dual test: max health 16000.

@@ -1,9 +1,9 @@
 {
- "version": "3.0.8",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.8.exe",
- "bytes": 1222656,
- "sha256": "8c94895bc7f3cbad992c95bf10c371393610bb441b38d6bbb021ebdda975a633",
- "sig": "9WMKH3pwu3WwTq1tIeJ9ehGyvXYuPmhvfKLRQmwoZBFEy/Q5MH2vGzo7G+wFXC+jWkgkDIoLSqzw4I16YmNpmw==",
- "notes": "+60% health online, only 2 characters in play online",
+ "version": "3.0.9",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.9.exe",
+ "bytes": 1229824,
+ "sha256": "f3f9cceb655e60a2623182c826b05c6d07615608a11e2afb6ce464ba52de75e3",
+ "sig": "rBloTftL1ZZfvLGvNARNVJS3QkskOOHNKeL1yK1X3wt8qY1kp+dZc+M8hmjCDgkSUTPL2Vo3b5jjRkGaVaqXsA==",
+ "notes": "Start-up window that shows what the app is doing",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
