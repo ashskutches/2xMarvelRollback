@@ -1,9 +1,9 @@
 {
- "version": "3.0.17",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.17.exe",
+ "version": "3.0.18",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-3.0.18.exe",
  "bytes": 1292800,
- "sha256": "0d24af8744ba7ec652e990ab7d3002e7d243500f5a389625c348fae0f87d32bc",
- "sig": "QMhVI1AE9QtBSV7eLNOlgv+EjJOTmJyl/OPdBDEqgF5r5YAcDUdmj27wNRTKU0snGxEBSX5Jy6NkT/c/X+XcOQ==",
- "notes": "Hold TAG = normal tag; KO'd assist stays longer; health by tier",
+ "sha256": "0d87a9377735c2d15f945c80b2e5906384eb0b7b6c809d593dc78ce61ae1a2f8",
+ "sig": "jC2h1FCyQ09t9PIWjmD3LF+0Fa86H9dmfol2iPXUYh7s1vVPn9roZHbzPlkQfDi/CKo4P9kvpqXCW/b3tKhbNw==",
+ "notes": "Health tiers per character (Ash's list)",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }

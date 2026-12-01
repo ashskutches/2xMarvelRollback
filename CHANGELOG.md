@@ -1,5 +1,10 @@
 # 2XKO Marvel — changelog
 
+## 3.0.18 (2026-12-01)
+- Health tiers: Ash's tweaked list from the "character health tiers" sheet (Top 145: Morrigan, Vergil, Zero;
+  Upper 150: Dante, Doom, Magneto, Nova, Strider, Firebrand, Deadpool, M.O.D.O.K.; Low 160: Ryu, Tron, She-Hulk,
+  Iron Man, Thor, Phoenix Wright, Felicia, Ghost Rider, Hsien-Ko, Iron Fist, Nemesis; Phoenix 240; the rest Medium 155).
+
 ## 3.0.17 (2026-12-01)
 - Hold TAG = the game's normal tag, always: with an assist out, a TAP is the active tag (on release) and a HOLD
   waits for the assist to leave, then does the regular tag. Before, any TAG press with an assist out became the
