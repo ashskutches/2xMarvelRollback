@@ -31,3 +31,11 @@ Something broke? Press **Ctrl+F12** in 2XKO Marvel: it sends your logs and shows
 
 `server/logs.mjs` (Bun, no dependencies) receives the reports. Railway: deploy this repo with root directory
 `server`, add a volume at `/data`, set `ADMIN_TOKEN`. The app learns the server's address from `latest.json`.
+
+## 2v2 development build (4 players)
+
+A separate build for 2v2 on four PCs (also 1v1 and 2 vs 1): `releases/Marvel2XKO-2v2-<version>.exe`, its own
+update manifest `latest-2v2.json` (the 1v1 app's `latest.json` is not touched). It installs into its own
+`Marvel2XKO 2v2` folder, never replaces the normal 2XKO Marvel, and only finds rooms of other 2v2-build players.
+It updates itself from `latest-2v2.json` every start (3.98.1 and later).
+
