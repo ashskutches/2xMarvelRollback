@@ -1,9 +1,9 @@
 {
- "version": "3.98.1",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.1.exe",
- "bytes": 17330688,
- "sha256": "07459b1da4dae494d87a0bc058094ade4ffbebcaadd40d3344f8c30e63e9c813",
- "sig": "qHd1MzntccKtMsgTPIFiCSujy65gvuBLCEIGE7WqO/SgMCsZl+oUnACwTirV1PAgRkOb9HmDOAfzumd5wQlnUQ==",
- "notes": "2v2 dev build: 4-seat room, auto-seat, black-screen fix, seat fix, auto-updates",
+ "version": "3.98.2",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.2.exe",
+ "bytes": 17335296,
+ "sha256": "f3b8c49957f7afaaa65fb070c5384952ff6d775891aa397f0c2dfd84dbb9e52b",
+ "sig": "PEyU3vbBrtJCT7rBifKYPaSSIgjpP+Bvl8apXnUH/CASFX5uskjK0CgI+hnIZKDdkr00QhpPsG+V4PUZbLlPMg==",
+ "notes": "2v2 3.98.2: 2v2 room start fixed (all four in one 2v2), 3-player rooms wait for the 4th, starts from Downloads and finds Marvel through Steam",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
