@@ -1,9 +1,9 @@
 {
- "version": "3.98.3",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.3.exe",
- "bytes": 17348096,
- "sha256": "81291bcc935787354100ac402d9849e5e0b8b96b0d8ef1d81eec59493afed8e0",
- "sig": "jhpO04pfzjFGQnIdnESetU/JPufivHvSmio/n3ziBB9WI8v7ACQ9K1ZSjCdzkmTWfY+jvEp/JDvuDU8iBFXxZQ==",
- "notes": "2v2 3.98.3: DESYNC FIX after tags (tag cost/neutral now the same on every PC), own shared memory, real player names + your card on the HUD",
+ "version": "3.98.4",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.4.exe",
+ "bytes": 17349632,
+ "sha256": "5b2836db4c90dbaa971a34f6b92cd20f0ac18752d1b3db2d38834f0b0eb9e1cf",
+ "sig": "touZOW3dR1psJi9FO5gD7UmozhV5XTKL5N55hN0Kajz14eHGsd1aqShppFqOkJEgKuniDMJLSd5dz6/0O+9WQw==",
+ "notes": "2v2 3.98.4: READY on your seat to start (nothing starts until everyone seated is ready), results-screen choice only counts for its own match, 2v2 desync dumps, live game log",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
