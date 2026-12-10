@@ -1,9 +1,9 @@
 {
- "version": "3.98.2",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.2.exe",
- "bytes": 17335296,
- "sha256": "f3b8c49957f7afaaa65fb070c5384952ff6d775891aa397f0c2dfd84dbb9e52b",
- "sig": "PEyU3vbBrtJCT7rBifKYPaSSIgjpP+Bvl8apXnUH/CASFX5uskjK0CgI+hnIZKDdkr00QhpPsG+V4PUZbLlPMg==",
- "notes": "2v2 3.98.2: 2v2 room start fixed (all four in one 2v2), 3-player rooms wait for the 4th, starts from Downloads and finds Marvel through Steam",
+ "version": "3.98.3",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.3.exe",
+ "bytes": 17348096,
+ "sha256": "81291bcc935787354100ac402d9849e5e0b8b96b0d8ef1d81eec59493afed8e0",
+ "sig": "jhpO04pfzjFGQnIdnESetU/JPufivHvSmio/n3ziBB9WI8v7ACQ9K1ZSjCdzkmTWfY+jvEp/JDvuDU8iBFXxZQ==",
+ "notes": "2v2 3.98.3: DESYNC FIX after tags (tag cost/neutral now the same on every PC), own shared memory, real player names + your card on the HUD",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
