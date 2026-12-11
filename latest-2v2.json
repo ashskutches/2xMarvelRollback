@@ -1,9 +1,9 @@
 {
- "version": "3.99.3",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.3.exe",
- "bytes": 21595648,
- "sha256": "0064b8cddcda0cf739eb5819db3eb0cb4fd2dcd6722efff7d1001df7d7197dbe",
- "sig": "vOERT9q56XejzTA0ABsbrvqy88VMZuryVccv18h+wJkphbhWPPeDlcH1QtNS2kI3hHyaZhrpxbfW4s3+5HTmNw==",
- "notes": "2v2 3.99.3: fix - a 2v1 / 1v2 crashed the PC with nobody across its row on the first frame (plus 3.99.2: loading screen, intros cut, no TACs online)",
+ "version": "3.99.4",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.4.exe",
+ "bytes": 21596672,
+ "sha256": "5917d9297b268709d1cae68aba73f83cd6ae8e04cb49285cd791eea89df16d6a",
+ "sig": "OLWoHHv4Skv5oT8g4LL0Qm80wQF7wu8oyqd8z0GpqzlrvmElIuKnFoPD+LStMpauLiiqwdLHwox23/dPDWe2sw==",
+ "notes": "2v2 3.99.4: START now counts down 3 seconds for everyone (press A on your seat to cancel); MAIN MENU after a match keeps your seat; plus 3.99.3: 2v1 / 1v2 crash fixed",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
