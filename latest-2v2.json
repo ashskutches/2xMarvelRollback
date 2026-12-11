@@ -1,9 +1,9 @@
 {
- "version": "3.99.2",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.2.exe",
+ "version": "3.99.3",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.3.exe",
  "bytes": 21595648,
- "sha256": "44372545234108a69e70c82763051259b619c8b4787404623553f44214edd19e",
- "sig": "JyrYGEh2/7C+AZv7pUI59dZdNrEpL/z0Ua4eidthDZLVcrUueiTXwVdc4WGHj9pjMDLztj0pQL5NOynoH0q2aQ==",
- "notes": "2v2 3.99.2: loading screen - everyone waits on one screen (names, characters, LOADING / READY) until all four games are in, then the fight starts together; intros cut; no TACs online; fix: skipping the intro / outro desynced a 2v2",
+ "sha256": "0064b8cddcda0cf739eb5819db3eb0cb4fd2dcd6722efff7d1001df7d7197dbe",
+ "sig": "vOERT9q56XejzTA0ABsbrvqy88VMZuryVccv18h+wJkphbhWPPeDlcH1QtNS2kI3hHyaZhrpxbfW4s3+5HTmNw==",
+ "notes": "2v2 3.99.3: fix - a 2v1 / 1v2 crashed the PC with nobody across its row on the first frame (plus 3.99.2: loading screen, intros cut, no TACs online)",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
