@@ -1,9 +1,9 @@
 {
- "version": "3.98.9",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.9.exe",
- "bytes": 21570560,
- "sha256": "19992e9d6eeb3f10bcbd939bbe7073e4bd1e4c1a968a165eef907bbd99ef11d1",
- "sig": "sYL/eozKW1y0DtmG80qNH5RXJlMMSA+4ZPN/qE6Z4r1LGeMaRzT41S1h3Qe+wbXvzRC28a1chg8L0q+jAbPF5w==",
- "notes": "2v2 3.98.9: own CONTROLS screen (Controls & settings > Controls: press a button per action, UMVC3 combos like L+M, M+H, team super); START button in the room (everyone READY, then START - pile in first); fix: your own READY now counts (2v2 picks matched across PCs); CREATE ROOM / FIND A ROOM; rematch keeps the teams in a 1v1",
+ "version": "3.99.0",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.0.exe",
+ "bytes": 21587968,
+ "sha256": "ff862c7b354cdc709f7121a08c1d220a4d14fbf5110640b74a48a91fe50b2553",
+ "sig": "qHmyO3P4DTU8uw13ZG8m9+pcqFM399/I8OtEb2fpuvSkm9acKZfhr3f05Qc+mKeIyWdoRLVgoAb7UzzNre2ggg==",
+ "notes": "2v2 3.99.0: 2v1 / 1v2 with three PCs (3 seated: everyone READY, then START); CHARACTER SELECT after a 2v2 or 2v1 takes everyone to character select; fix: a 2v2 could set up from an old view of the room",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
