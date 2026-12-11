@@ -1,9 +1,9 @@
 {
- "version": "3.99.0",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.0.exe",
+ "version": "3.99.1",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.1.exe",
  "bytes": 21587968,
- "sha256": "ff862c7b354cdc709f7121a08c1d220a4d14fbf5110640b74a48a91fe50b2553",
- "sig": "qHmyO3P4DTU8uw13ZG8m9+pcqFM399/I8OtEb2fpuvSkm9acKZfhr3f05Qc+mKeIyWdoRLVgoAb7UzzNre2ggg==",
- "notes": "2v2 3.99.0: 2v1 / 1v2 with three PCs (3 seated: everyone READY, then START); CHARACTER SELECT after a 2v2 or 2v1 takes everyone to character select; fix: a 2v2 could set up from an old view of the room",
+ "sha256": "3bf8100fdd6f7942e26a4642c45f58a3cbfdd579b2d1f73bd570d020cc185a21",
+ "sig": "BimdVyBDIll2XbkvKLfCVr2c4i0M+qrQT8qoJGyznZ5eROD8vk+khi4OAIXbWoJhRrPG5Sb/UXmvqx1dpCgANA==",
+ "notes": "2v2 3.99.1: a match only starts when someone presses START (everyone READY first) - fixes matches starting by themselves and the desyncs they caused (the next match reused the last one's picks on some PCs)",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
