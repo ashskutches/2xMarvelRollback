@@ -1,9 +1,9 @@
 {
- "version": "3.98.8",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.8.exe",
- "bytes": 21557248,
- "sha256": "23a984f68d3b3257b2b3fc73a21f3b5426ef5528f6797db34d3338333795563f",
- "sig": "2das+cQcSpXdFl60yEAUaq4izZ7jliCPM01Jbxgp8cnCgxeyX9U7YZerCxR7f5/zu0dEGfQ+ODG5lT5Q0CFuOQ==",
- "notes": "2v2 3.98.8: new 2XKO Marvel home screen; buttons are set in the game (Options > Button Config: Assist 1 = ASSIST, Assist 2 = TAG - TAG is RB by default now); no F10 setup screen; plus 3.98.6 (2v2 ends cleanly on desync / missing picks / a leaver, same-update rooms, auto desync logs)",
+ "version": "3.98.9",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.9.exe",
+ "bytes": 21570560,
+ "sha256": "19992e9d6eeb3f10bcbd939bbe7073e4bd1e4c1a968a165eef907bbd99ef11d1",
+ "sig": "sYL/eozKW1y0DtmG80qNH5RXJlMMSA+4ZPN/qE6Z4r1LGeMaRzT41S1h3Qe+wbXvzRC28a1chg8L0q+jAbPF5w==",
+ "notes": "2v2 3.98.9: own CONTROLS screen (Controls & settings > Controls: press a button per action, UMVC3 combos like L+M, M+H, team super); START button in the room (everyone READY, then START - pile in first); fix: your own READY now counts (2v2 picks matched across PCs); CREATE ROOM / FIND A ROOM; rematch keeps the teams in a 1v1",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
