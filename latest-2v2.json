@@ -1,9 +1,9 @@
 {
- "version": "3.98.6",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.6.exe",
- "bytes": 17351680,
- "sha256": "212538285cedf3a748c35393fd7bb96ad041efbc3c95a6b3125719ed5e8d1d2d",
- "sig": "YoF818lYEHVRuUsmsxh7OlHDuie3jD8HiwLlzMlnzMi2bPfDdwp4dw35ozY3B27ZNtS+6MpdrLiohyVe2nx1fQ==",
- "notes": "2v2 3.98.6: smaller, quieter overlay; a 2v2 that desyncs, misses a pick or loses a player ends for everyone with the reason; rooms only mix players on the same update; desync logs sent automatically; rematch keeps teams; no delay/start prompts; one pick each in a 2v2",
+ "version": "3.98.8",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.98.8.exe",
+ "bytes": 21557248,
+ "sha256": "23a984f68d3b3257b2b3fc73a21f3b5426ef5528f6797db34d3338333795563f",
+ "sig": "2das+cQcSpXdFl60yEAUaq4izZ7jliCPM01Jbxgp8cnCgxeyX9U7YZerCxR7f5/zu0dEGfQ+ODG5lT5Q0CFuOQ==",
+ "notes": "2v2 3.98.8: new 2XKO Marvel home screen; buttons are set in the game (Options > Button Config: Assist 1 = ASSIST, Assist 2 = TAG - TAG is RB by default now); no F10 setup screen; plus 3.98.6 (2v2 ends cleanly on desync / missing picks / a leaver, same-update rooms, auto desync logs)",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
