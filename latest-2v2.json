@@ -1,9 +1,9 @@
 {
- "version": "3.99.1",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.1.exe",
- "bytes": 21587968,
- "sha256": "3bf8100fdd6f7942e26a4642c45f58a3cbfdd579b2d1f73bd570d020cc185a21",
- "sig": "BimdVyBDIll2XbkvKLfCVr2c4i0M+qrQT8qoJGyznZ5eROD8vk+khi4OAIXbWoJhRrPG5Sb/UXmvqx1dpCgANA==",
- "notes": "2v2 3.99.1: a match only starts when someone presses START (everyone READY first) - fixes matches starting by themselves and the desyncs they caused (the next match reused the last one's picks on some PCs)",
+ "version": "3.99.2",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.2.exe",
+ "bytes": 21595648,
+ "sha256": "44372545234108a69e70c82763051259b619c8b4787404623553f44214edd19e",
+ "sig": "JyrYGEh2/7C+AZv7pUI59dZdNrEpL/z0Ua4eidthDZLVcrUueiTXwVdc4WGHj9pjMDLztj0pQL5NOynoH0q2aQ==",
+ "notes": "2v2 3.99.2: loading screen - everyone waits on one screen (names, characters, LOADING / READY) until all four games are in, then the fight starts together; intros cut; no TACs online; fix: skipping the intro / outro desynced a 2v2",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }

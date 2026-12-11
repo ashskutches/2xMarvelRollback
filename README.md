@@ -39,6 +39,6 @@ update manifest `latest-2v2.json` (the 1v1 app's `latest.json` is not touched). 
 `Marvel2XKO 2v2` folder, never replaces the normal 2XKO Marvel, and only finds rooms of other 2v2-build players.
 It updates itself from `latest-2v2.json` every start (3.98.1 and later).
 
-Newest: [Marvel2XKO-2v2-3.99.1.exe](releases/Marvel2XKO-2v2-3.99.1.exe) - download it and double-click it (from
+Newest: [Marvel2XKO-2v2-3.99.2.exe](releases/Marvel2XKO-2v2-3.99.2.exe) - download it and double-click it (from
 Downloads is fine): it finds Marvel through Steam and installs itself. Turn Steam Input off for UMVC3 first.
 
