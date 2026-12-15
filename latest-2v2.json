@@ -1,9 +1,9 @@
 {
- "version": "3.99.7",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.7.exe",
+ "version": "3.99.8",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.8.exe",
  "bytes": 21605888,
- "sha256": "8bb90003bbb33ffd43ee8e02068dce234247eee562125465cf4e13a808d41243",
- "sig": "ed4xrhSJgMZKS6fwFSfpqsc8ikKFpogS8CJzhj9RrTNUAnuaDRtiDRWL+NUcotYbHAqeAcVVhYuuU9cjg8ARRQ==",
- "notes": "2v2 3.99.7: in a 1v2 / 2v1 the solo player picks both of their characters. Plus 3.99.6 controller diagnostics; 3.99.5: nothing starts until someone presses START; character select opens reliably",
+ "sha256": "f95ad2d7d9a2d6bc1cb65abe62b7d6797add9f104a21f62f7f050fa7d53004d7",
+ "sig": "tx27Lt0IJ1wMA2FftlrzMxRpb/hBTr92JnLNEYAbdZGCmskMHM+nHTm6/UpSmK2LGhaK3Gi46bKjkfD0TGpc0A==",
+ "notes": "2v2 3.99.8: PlayStation controllers (DualSense / DualShock 4) work in the game again - they join as a player by themselves. Plus 3.99.7: in a 1v2 / 2v1 the solo player picks both characters",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
