@@ -1,9 +1,9 @@
 {
-  "version": "3.99.13",
-  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.13.exe",
+  "version": "3.99.14",
+  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.14.exe",
   "bytes": 21605888,
-  "sha256": "4914bc899537a91b45d2c25496d4cfbefc00cd56b50adcf41bb7b1d766f8175d",
-  "sig": "fcxz0+CTvF+STeQpnUmLYSIn7GW6+KPGtQZUFWefRNX83nJ86G0NozM3tbcIh20Q8snDuAOBZk37M5t7hLbUZw==",
-  "notes": "2v2 3.99.13: back to the 3.99.8 build that worked (3.99.9 - 3.99.11 could freeze the start of a 2v2). Includes PlayStation controller support and the 1v2 / 2v1 solo picking both characters.",
+  "sha256": "42acbeb45aea5445d6946aebab8d4d5b0fd7857732f20568f6724535eeebcb1f",
+  "sig": "KJwQYRgKadulB3gHwuOADxWfKBCtyrkul4iNrDb48brz9iuj963NyUG9Bg8lT3Yu+VHMHG1YV0T2/9MSkll8lA==",
+  "notes": "2v2 3.99.14: fixes 2v2 matches freezing right at the start (the four PCs used different input delays). Otherwise the same as 3.99.8.",
   "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
