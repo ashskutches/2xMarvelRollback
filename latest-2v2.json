@@ -1,9 +1,9 @@
 {
- "version": "3.99.4",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.4.exe",
- "bytes": 21596672,
- "sha256": "5917d9297b268709d1cae68aba73f83cd6ae8e04cb49285cd791eea89df16d6a",
- "sig": "OLWoHHv4Skv5oT8g4LL0Qm80wQF7wu8oyqd8z0GpqzlrvmElIuKnFoPD+LStMpauLiiqwdLHwox23/dPDWe2sw==",
- "notes": "2v2 3.99.4: START now counts down 3 seconds for everyone (press A on your seat to cancel); MAIN MENU after a match keeps your seat; plus 3.99.3: 2v1 / 1v2 crash fixed",
+ "version": "3.99.5",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.5.exe",
+ "bytes": 21599744,
+ "sha256": "221af86ced6029f07e828938909bcd01eea2b91c3dcc62972834c6b199f04d2d",
+ "sig": "Pb/RqrgWJodAVzu7eFXdBjo2dWizmB9KewSjspTUC8MV0wIyPvoKHvFZ2Siov4n4T/+FrOwaIffKYzRqMYvaeg==",
+ "notes": "2v2 3.99.5: nothing starts until someone presses START; character select opens reliably; CHARACTER SELECT after a match goes back through the room; leaving tells everyone who left; REMATCH desync fixed",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
