@@ -1,9 +1,9 @@
 {
- "version": "3.99.6",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.6.exe",
+ "version": "3.99.7",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.7.exe",
  "bytes": 21605888,
- "sha256": "949f87ae9b9ee4192222f7b565a44842c87b3bc1ba1944c14999d9eceadc235f",
- "sig": "JS5SKpIJLC74GrAHdapQcnJpz/ow+Ll/kwhuVhKblCnPri4FSUh63LpRex06a0DDD2ELSOrtD+jC3Yfkh7hq1w==",
- "notes": "2v2 3.99.6: controller diagnostics in the logs (PlayStation pads, Steam Input). Plus 3.99.5: nothing starts until someone presses START; character select opens reliably; leaving tells everyone who left; REMATCH desync fixed",
+ "sha256": "8bb90003bbb33ffd43ee8e02068dce234247eee562125465cf4e13a808d41243",
+ "sig": "ed4xrhSJgMZKS6fwFSfpqsc8ikKFpogS8CJzhj9RrTNUAnuaDRtiDRWL+NUcotYbHAqeAcVVhYuuU9cjg8ARRQ==",
+ "notes": "2v2 3.99.7: in a 1v2 / 2v1 the solo player picks both of their characters. Plus 3.99.6 controller diagnostics; 3.99.5: nothing starts until someone presses START; character select opens reliably",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
