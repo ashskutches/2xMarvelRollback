@@ -1,9 +1,9 @@
 {
-  "version": "3.99.14",
-  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.14.exe",
-  "bytes": 21605888,
-  "sha256": "42acbeb45aea5445d6946aebab8d4d5b0fd7857732f20568f6724535eeebcb1f",
-  "sig": "KJwQYRgKadulB3gHwuOADxWfKBCtyrkul4iNrDb48brz9iuj963NyUG9Bg8lT3Yu+VHMHG1YV0T2/9MSkll8lA==",
-  "notes": "2v2 3.99.14: fixes 2v2 matches freezing right at the start (the four PCs used different input delays). Otherwise the same as 3.99.8.",
+  "version": "3.99.15",
+  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.15.exe",
+  "bytes": 21625856,
+  "sha256": "6eb3b2fd386f4163ff8ae9c036c0a9a3dc0c819a6296a6e584ebbf4282422c7f",
+  "sig": "aZCCV9P9T860arA4HKvkN04wg4prSvhW955X7oKlm/Y1ADCftbIDPf4YV796GTtv8PGm8YwTbjd1z9b/7J4Z+g==",
+  "notes": "2v2 3.99.15: assists take normal damage, +20% health, TAUNT button (BACK), one TAG tap, no assists before FIGHT, one assist per combo, partner DHCs, 2.5x regen, Strider Ouroboros 1 bar / half time / builds meter, Vergil swords 2 bars",
   "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
