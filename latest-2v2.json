@@ -1,9 +1,9 @@
 {
-  "version": "3.99.10",
-  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.10.exe",
+  "version": "3.99.11",
+  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.11.exe",
   "bytes": 21612032,
-  "sha256": "25424c4af761b23bcfacf5232649565d6616bec4bd43705a4c27e798706beb20",
-  "sig": "AVHUOO93Ely2zUwPuVrH2eLtZ0P4/QJPec94jNxtPfKuy3ypWg6hx0FeD0yHo4WFJf2Ib8v0F3GBk2z2MvUlfw==",
-  "notes": "2v2 3.99.10: fixes 3.99.9 getting stuck at the round intro. Plus 3.99.9: one TAG tap is enough; no assists before FIGHT; one assist per combo; only the partner DHCs; Last Stand stays on during a KO'd assist call; hold ASSIST at the intro to start with your partner; 2.5x regen",
+  "sha256": "7841472a4f8bc2b068744569e5d55ffe18a3f3ad08710848099ee1d4ee0b7951",
+  "sig": "HDUrYykj935R/HEPqrT60ka0Mq7oIZT98cxvu7kXTraznbGWbCNU0Yf//ziX8gRCM5kf53FoFe1WOzxxPMSkoQ==",
+  "notes": "2v2 3.99.11: fixes the game freezing at the start of a 2v2. Plus 3.99.9: one TAG tap is enough; no assists before FIGHT; one assist per combo; only the partner DHCs; Last Stand stays on during a KO'd assist call; 2.5x off-screen regen",
   "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
