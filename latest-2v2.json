@@ -1,9 +1,9 @@
 {
- "version": "3.99.8",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.8.exe",
- "bytes": 21605888,
- "sha256": "f95ad2d7d9a2d6bc1cb65abe62b7d6797add9f104a21f62f7f050fa7d53004d7",
- "sig": "tx27Lt0IJ1wMA2FftlrzMxRpb/hBTr92JnLNEYAbdZGCmskMHM+nHTm6/UpSmK2LGhaK3Gi46bKjkfD0TGpc0A==",
- "notes": "2v2 3.99.8: PlayStation controllers (DualSense / DualShock 4) work in the game again - they join as a player by themselves. Plus 3.99.7: in a 1v2 / 2v1 the solo player picks both characters",
- "logs": "https://2xmarvelrollback-production.up.railway.app"
+  "version": "3.99.9",
+  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.9.exe",
+  "bytes": 21611008,
+  "sha256": "b0a9e2e324233b06710deb83db9cd932302046153eb01ba8b0a0ffad29faefe3",
+  "sig": "qfyDtxpjjsv97ziizMmt0jsGBK9F49yAT5tAoM9uoGa36IbqR7o17fqrsIlI5K89rzkiocbGqCRVRFUKTFm7SA==",
+  "notes": "2v2 3.99.9 playtest fixes: one TAG tap is enough while the assist comes in; no assists before FIGHT; one assist per combo; only the partner can DHC; Last Stand / roman cancel stay on during a KO'd assist call; hold ASSIST at the intro to start with your partner; 2.5x off-screen regen",
+  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
