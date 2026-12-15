@@ -1,9 +1,9 @@
 {
- "version": "3.99.5",
- "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.5.exe",
- "bytes": 21599744,
- "sha256": "221af86ced6029f07e828938909bcd01eea2b91c3dcc62972834c6b199f04d2d",
- "sig": "Pb/RqrgWJodAVzu7eFXdBjo2dWizmB9KewSjspTUC8MV0wIyPvoKHvFZ2Siov4n4T/+FrOwaIffKYzRqMYvaeg==",
- "notes": "2v2 3.99.5: nothing starts until someone presses START; character select opens reliably; CHARACTER SELECT after a match goes back through the room; leaving tells everyone who left; REMATCH desync fixed",
+ "version": "3.99.6",
+ "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.6.exe",
+ "bytes": 21605888,
+ "sha256": "949f87ae9b9ee4192222f7b565a44842c87b3bc1ba1944c14999d9eceadc235f",
+ "sig": "JS5SKpIJLC74GrAHdapQcnJpz/ow+Ll/kwhuVhKblCnPri4FSUh63LpRex06a0DDD2ELSOrtD+jC3Yfkh7hq1w==",
+ "notes": "2v2 3.99.6: controller diagnostics in the logs (PlayStation pads, Steam Input). Plus 3.99.5: nothing starts until someone presses START; character select opens reliably; leaving tells everyone who left; REMATCH desync fixed",
  "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
