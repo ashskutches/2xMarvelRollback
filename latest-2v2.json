@@ -1,9 +1,9 @@
 {
-  "version": "3.99.11",
-  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.11.exe",
-  "bytes": 21612032,
-  "sha256": "7841472a4f8bc2b068744569e5d55ffe18a3f3ad08710848099ee1d4ee0b7951",
-  "sig": "HDUrYykj935R/HEPqrT60ka0Mq7oIZT98cxvu7kXTraznbGWbCNU0Yf//ziX8gRCM5kf53FoFe1WOzxxPMSkoQ==",
-  "notes": "2v2 3.99.11: fixes the game freezing at the start of a 2v2. Plus 3.99.9: one TAG tap is enough; no assists before FIGHT; one assist per combo; only the partner DHCs; Last Stand stays on during a KO'd assist call; 2.5x off-screen regen",
+  "version": "3.99.13",
+  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.13.exe",
+  "bytes": 21605888,
+  "sha256": "4914bc899537a91b45d2c25496d4cfbefc00cd56b50adcf41bb7b1d766f8175d",
+  "sig": "fcxz0+CTvF+STeQpnUmLYSIn7GW6+KPGtQZUFWefRNX83nJ86G0NozM3tbcIh20Q8snDuAOBZk37M5t7hLbUZw==",
+  "notes": "2v2 3.99.13: back to the 3.99.8 build that worked (3.99.9 - 3.99.11 could freeze the start of a 2v2). Includes PlayStation controller support and the 1v2 / 2v1 solo picking both characters.",
   "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
