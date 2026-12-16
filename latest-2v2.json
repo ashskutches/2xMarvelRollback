@@ -1,9 +1,9 @@
 {
-  "version": "3.99.15",
-  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.15.exe",
-  "bytes": 21625856,
-  "sha256": "6eb3b2fd386f4163ff8ae9c036c0a9a3dc0c819a6296a6e584ebbf4282422c7f",
-  "sig": "aZCCV9P9T860arA4HKvkN04wg4prSvhW955X7oKlm/Y1ADCftbIDPf4YV796GTtv8PGm8YwTbjd1z9b/7J4Z+g==",
-  "notes": "2v2 3.99.15: assists take normal damage, +20% health, TAUNT button (BACK), one TAG tap, no assists before FIGHT, one assist per combo, partner DHCs, 2.5x regen, Strider Ouroboros 1 bar / half time / builds meter, Vergil swords 2 bars",
+  "version": "3.99.16",
+  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.16.exe",
+  "bytes": 25836544,
+  "sha256": "3f25851a6df53b761b5b56f844edcf538f1f582d8494de840b408ea980eda181",
+  "sig": "7GMEMxcRr5KOzV6TX2yXjt+Y/v2C0o9hCOwPMegHJ5ez7QucBON4SzNItY3te+sAvru5/u3o2TAUf6YXfjTTQg==",
+  "notes": "2v2 3.99.16: Strider's Ouroboros works with 1 bar; Training has the 2XKO rules; round timer runs twice as long; host sets FIRST TO with LB in the room; tagged-in character glows; Nemesis level 3 invincible startup; new home art.",
   "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
