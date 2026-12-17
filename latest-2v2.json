@@ -1,9 +1,9 @@
 {
-  "version": "3.99.16",
-  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.16.exe",
-  "bytes": 25836544,
-  "sha256": "3f25851a6df53b761b5b56f844edcf538f1f582d8494de840b408ea980eda181",
-  "sig": "7GMEMxcRr5KOzV6TX2yXjt+Y/v2C0o9hCOwPMegHJ5ez7QucBON4SzNItY3te+sAvru5/u3o2TAUf6YXfjTTQg==",
-  "notes": "2v2 3.99.16: Strider's Ouroboros works with 1 bar; Training has the 2XKO rules; round timer runs twice as long; host sets FIRST TO with LB in the room; tagged-in character glows; Nemesis level 3 invincible startup; new home art.",
+  "version": "3.99.17",
+  "url": "https://raw.githubusercontent.com/ashskutches/2xMarvelRollback/main/releases/Marvel2XKO-2v2-3.99.17.exe",
+  "bytes": 25829376,
+  "sha256": "c2ae642519a49ab71d8fa60cce66d5f7e8db0aa70df6ece30bca51b929bff0d1",
+  "sig": "fyh2WBZqzl5g60jDA5OyG0gu2GNlbY515jpCBSDh189z7Rr4l5UGM6Qkz0SSys5FXp6vPN0aCm+2pEcsSfe4hw==",
+  "notes": "2v2 3.99.17: Strider, Vergil, Zero and Morrigan installs back to the game's own cost and length; lobby shows the set length (host changes it with LB); updates show up right away on restart.",
   "logs": "https://2xmarvelrollback-production.up.railway.app"
 }
